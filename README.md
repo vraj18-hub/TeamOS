@@ -2,7 +2,7 @@
 
 **A shared workspace for teams, projects, tasks, and meetings.**
 
-[Open the live app](https://teamos.up.railway.app)
+[Open the live app](https://teamos.up.railway.app) · [Download the 24-second demo (MP4, 12.1 MB)](https://github.com/vraj18-hub/TeamOS/raw/refs/heads/main/TeamOS.mp4)
 
 TeamOS brings planning and day-to-day collaboration into one place. Create a team, invite members, organize projects, track work on a board or list, and turn meeting notes into reviewable tasks.
 
